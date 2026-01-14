@@ -1,0 +1,46 @@
+com.rakshakavach.app-activity-ktx-1.8.2-0 C:\Users\balaj\.gradle\caches\transforms-3\08663e753ff777e773fb935432aadaeb\transformed\activity-ktx-1.8.2\res
+com.rakshakavach.app-activity-compose-1.8.2-1 C:\Users\balaj\.gradle\caches\transforms-3\109b106fe954c98fc2243b228af51294\transformed\activity-compose-1.8.2\res
+com.rakshakavach.app-material-release-2 C:\Users\balaj\.gradle\caches\transforms-3\17d3a54845ad94d5ca6222ecac8e00cb\transformed\material-release\res
+com.rakshakavach.app-lifecycle-viewmodel-ktx-2.7.0-3 C:\Users\balaj\.gradle\caches\transforms-3\18f4f1b56503ab8d9a4812daea317a37\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.rakshakavach.app-ui-geometry-release-4 C:\Users\balaj\.gradle\caches\transforms-3\2374cca6a69ccc6b62a866131677d8f8\transformed\ui-geometry-release\res
+com.rakshakavach.app-activity-1.8.2-5 C:\Users\balaj\.gradle\caches\transforms-3\23b6a548bd8fe0f78f7a9b51caed05c6\transformed\activity-1.8.2\res
+com.rakshakavach.app-lifecycle-runtime-ktx-2.7.0-6 C:\Users\balaj\.gradle\caches\transforms-3\287606be0097397f2404b77af608e3da\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.rakshakavach.app-material3-release-7 C:\Users\balaj\.gradle\caches\transforms-3\2aa8d0fedaa49dc8495b197414bbff29\transformed\material3-release\res
+com.rakshakavach.app-core-ktx-1.12.0-8 C:\Users\balaj\.gradle\caches\transforms-3\39303411e47e50e4ca8f68e30aaac4b9\transformed\core-ktx-1.12.0\res
+com.rakshakavach.app-material-ripple-release-9 C:\Users\balaj\.gradle\caches\transforms-3\3c15ea07e55ec5fce62d2020a01ca55b\transformed\material-ripple-release\res
+com.rakshakavach.app-ui-tooling-data-release-10 C:\Users\balaj\.gradle\caches\transforms-3\3ca26ab6453c64f5916ead257aeb1215\transformed\ui-tooling-data-release\res
+com.rakshakavach.app-material-icons-extended-release-11 C:\Users\balaj\.gradle\caches\transforms-3\410dfde71881b40e9bee9eef61b60106\transformed\material-icons-extended-release\res
+com.rakshakavach.app-lifecycle-viewmodel-2.7.0-12 C:\Users\balaj\.gradle\caches\transforms-3\4756caf5259fb43ed9ddae186fc9e6af\transformed\lifecycle-viewmodel-2.7.0\res
+com.rakshakavach.app-lifecycle-viewmodel-savedstate-2.7.0-13 C:\Users\balaj\.gradle\caches\transforms-3\4b3bf12ea2b0a1f92c0697962470e32c\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.rakshakavach.app-emoji2-1.3.0-14 C:\Users\balaj\.gradle\caches\transforms-3\4dac2d717c4ec88716faf43e87ac0eed\transformed\emoji2-1.3.0\res
+com.rakshakavach.app-animation-release-15 C:\Users\balaj\.gradle\caches\transforms-3\593078a762d6d0141224662710f591ce\transformed\animation-release\res
+com.rakshakavach.app-foundation-layout-release-16 C:\Users\balaj\.gradle\caches\transforms-3\5cd2e57dca50d7b8b7271cbb9a30ad79\transformed\foundation-layout-release\res
+com.rakshakavach.app-annotation-experimental-1.4.0-17 C:\Users\balaj\.gradle\caches\transforms-3\68768125b0934d539f0d3b5f6d865af3\transformed\annotation-experimental-1.4.0\res
+com.rakshakavach.app-material-icons-core-release-18 C:\Users\balaj\.gradle\caches\transforms-3\6e8a2bb1f84e7377e736ad06e9472fce\transformed\material-icons-core-release\res
+com.rakshakavach.app-ui-unit-release-19 C:\Users\balaj\.gradle\caches\transforms-3\7a940edcbca5915ee44863dbe4a5bea3\transformed\ui-unit-release\res
+com.rakshakavach.app-profileinstaller-1.3.0-20 C:\Users\balaj\.gradle\caches\transforms-3\86b69b8a099e8194b5deb61686117a2b\transformed\profileinstaller-1.3.0\res
+com.rakshakavach.app-savedstate-1.2.1-21 C:\Users\balaj\.gradle\caches\transforms-3\8bd9ca081b9a8629ee94825884844675\transformed\savedstate-1.2.1\res
+com.rakshakavach.app-lifecycle-process-2.7.0-22 C:\Users\balaj\.gradle\caches\transforms-3\8e6827070e0ec191a16d4861e6a0a677\transformed\lifecycle-process-2.7.0\res
+com.rakshakavach.app-savedstate-ktx-1.2.1-23 C:\Users\balaj\.gradle\caches\transforms-3\90ad8ad498130829e7c0de02ba4b3a09\transformed\savedstate-ktx-1.2.1\res
+com.rakshakavach.app-startup-runtime-1.1.1-24 C:\Users\balaj\.gradle\caches\transforms-3\92021c36b13b016ffddacb07362b854a\transformed\startup-runtime-1.1.1\res
+com.rakshakavach.app-ui-tooling-release-25 C:\Users\balaj\.gradle\caches\transforms-3\937d363a1fd41da49915355d5e3c5393\transformed\ui-tooling-release\res
+com.rakshakavach.app-core-1.12.0-26 C:\Users\balaj\.gradle\caches\transforms-3\951fe60d873c55c665de0ec53a2c8c1c\transformed\core-1.12.0\res
+com.rakshakavach.app-ui-util-release-27 C:\Users\balaj\.gradle\caches\transforms-3\9f39a886f70d786d9b7fc9224be4ed31\transformed\ui-util-release\res
+com.rakshakavach.app-ui-release-28 C:\Users\balaj\.gradle\caches\transforms-3\a5c091e797d822a9500fc0c1dc4ab314\transformed\ui-release\res
+com.rakshakavach.app-foundation-release-29 C:\Users\balaj\.gradle\caches\transforms-3\b9a0b32e5e84947fc63606a51c89d169\transformed\foundation-release\res
+com.rakshakavach.app-lifecycle-runtime-2.7.0-30 C:\Users\balaj\.gradle\caches\transforms-3\bbbc71b31ff6677c261dad87f9e210ff\transformed\lifecycle-runtime-2.7.0\res
+com.rakshakavach.app-customview-poolingcontainer-1.0.0-31 C:\Users\balaj\.gradle\caches\transforms-3\bffda33ccd38cbbe027ff1f6b46072c9\transformed\customview-poolingcontainer-1.0.0\res
+com.rakshakavach.app-ui-graphics-release-32 C:\Users\balaj\.gradle\caches\transforms-3\c59022986920a2d35592014d6a72bcae\transformed\ui-graphics-release\res
+com.rakshakavach.app-runtime-saveable-release-33 C:\Users\balaj\.gradle\caches\transforms-3\cb9359042b85c5891e03365c0f9fee08\transformed\runtime-saveable-release\res
+com.rakshakavach.app-ui-tooling-preview-release-34 C:\Users\balaj\.gradle\caches\transforms-3\cfb786ad3642dbc1b8a5ae759bba92c0\transformed\ui-tooling-preview-release\res
+com.rakshakavach.app-lifecycle-livedata-core-2.7.0-35 C:\Users\balaj\.gradle\caches\transforms-3\dc281923f70163114e7ece103d2d71b9\transformed\lifecycle-livedata-core-2.7.0\res
+com.rakshakavach.app-runtime-release-36 C:\Users\balaj\.gradle\caches\transforms-3\e412f368f7aef87191768ccdaa98d5e7\transformed\runtime-release\res
+com.rakshakavach.app-ui-text-release-37 C:\Users\balaj\.gradle\caches\transforms-3\ecb86448ec98a6f8234bb4c471f1b23f\transformed\ui-text-release\res
+com.rakshakavach.app-core-runtime-2.2.0-38 C:\Users\balaj\.gradle\caches\transforms-3\f78626a2de4473683bccdfe48b00017c\transformed\core-runtime-2.2.0\res
+com.rakshakavach.app-animation-core-release-39 C:\Users\balaj\.gradle\caches\transforms-3\fee1f5b0901965dccec73194ed46c0f3\transformed\animation-core-release\res
+com.rakshakavach.app-resValues-40 C:\Users\balaj\Downloads\GDG Techsprint hackathon\app\build\generated\res\resValues\debug
+com.rakshakavach.app-packageDebugResources-41 C:\Users\balaj\Downloads\GDG Techsprint hackathon\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.rakshakavach.app-packageDebugResources-42 C:\Users\balaj\Downloads\GDG Techsprint hackathon\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.rakshakavach.app-merged_res-43 C:\Users\balaj\Downloads\GDG Techsprint hackathon\app\build\intermediates\merged_res\debug
+com.rakshakavach.app-debug-44 C:\Users\balaj\Downloads\GDG Techsprint hackathon\app\src\debug\res
+com.rakshakavach.app-main-45 C:\Users\balaj\Downloads\GDG Techsprint hackathon\app\src\main\res
